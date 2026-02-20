@@ -1,8 +1,5 @@
-.env
 certificates/
 # ==================== Environment Variables ====================
-.env
-.env.local
 .env.*.local
 
 # ==================== Python ====================
@@ -108,14 +105,12 @@ dist/
 
 # Misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
 # ==================== IDEs / Editors ====================
 # VS Code
-.vscode/
 *.code-workspace
 
 # JetBrains IDEs
@@ -187,3 +182,4 @@ logs/
 # !IMPLEMENTATION_SUMMARY.md
 # !ARCHITECTURE.md
 # !FILE_INDEX.md
+config.bat
